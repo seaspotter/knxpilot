@@ -10,6 +10,12 @@ from the glossary in `DEVELOPMENT.md` ("Naming").
 
 ## [Unreleased]
 
+### Changed
+- `fastapi` 0.165.0 → 0.165.1 (patch, Swagger UI multi-file upload fix
+  plus translations only), `uvicorn[standard]` 0.54.0 → 0.55.0,
+  `reportlab` 5.1.1 → 5.1.3, dev-only `httpx2` 2.16.2 → 2.18.0. Full test
+  suite (160 tests) passes against all four.
+
 ## [0.10.5] - 2026-11-21
 
 ### Changed
