@@ -94,3 +94,4 @@ gestellt werden, nicht nur jenen, denen eine Kopie ausgehändigt wird.
 Vor einer Veröffentlichung "the project author(s)" im Lizenz-Header am
 Anfang von `backend/main.py` durch den tatsächlichen Namen bzw. die Firma
 ersetzen.
+
